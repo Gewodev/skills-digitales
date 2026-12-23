@@ -1,0 +1,8 @@
+{
+  "name": "herdr-hc-orchestration",
+  "version": "1.0.0",
+  "description": "Controlar agentes con Herdr. Necesita Herdr en el equipo.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

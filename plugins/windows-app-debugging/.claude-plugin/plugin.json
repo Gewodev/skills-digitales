@@ -1,0 +1,8 @@
+{
+  "name": "windows-app-debugging",
+  "version": "1.0.0",
+  "description": "Diagnosticar cierres, cuelgues y fallos de apps en Windows.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

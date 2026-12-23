@@ -1,0 +1,8 @@
+{
+  "name": "last30days",
+  "version": "1.0.0",
+  "description": "Qué se ha dicho de un tema en los últimos 30 días.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

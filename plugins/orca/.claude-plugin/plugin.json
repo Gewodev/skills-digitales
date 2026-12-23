@@ -1,0 +1,8 @@
+{
+  "name": "orca",
+  "version": "1.0.0",
+  "description": "Controlar Orca desde Claude. Necesita Orca en el equipo.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

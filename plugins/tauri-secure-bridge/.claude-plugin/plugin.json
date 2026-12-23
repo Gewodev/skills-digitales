@@ -1,0 +1,8 @@
+{
+  "name": "tauri-secure-bridge",
+  "version": "1.0.0",
+  "description": "Comandos e IPC seguros en apps Tauri 2.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "find-skills",
+  "version": "1.0.0",
+  "description": "Buscar una skill que ya exista.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

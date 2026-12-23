@@ -1,0 +1,8 @@
+{
+  "name": "firmware-embebido",
+  "version": "1.0.0",
+  "description": "Firmware para ESP32, Arduino, STM32, RP2040 y nRF.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

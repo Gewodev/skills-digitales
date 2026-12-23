@@ -1,0 +1,8 @@
+{
+  "name": "humanizer",
+  "version": "1.0.0",
+  "description": "Quitar el tono de IA de un texto.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

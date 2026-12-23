@@ -1,0 +1,8 @@
+{
+  "name": "unslop-anything",
+  "version": "1.0.0",
+  "description": "Detectar y corregir interfaces que parecen hechas por IA.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

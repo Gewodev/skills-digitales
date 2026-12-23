@@ -1,0 +1,8 @@
+{
+  "name": "blender",
+  "version": "1.0.0",
+  "description": "Modelar, iluminar, renderizar y exportar con Blender. Necesita Blender en el equipo.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

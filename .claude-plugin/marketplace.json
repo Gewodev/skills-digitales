@@ -5,34 +5,238 @@
   },
   "plugins": [
     {
-      "name": "desarrollo",
-      "source": "./plugins/desarrollo",
-      "description": "Viabilidad, planificación, código, errores, pruebas, seguridad, firmware y revisión. Incluye agentes especializados."
+      "name": "planificar-proyecto",
+      "source": "./plugins/planificar-proyecto",
+      "description": "Pasar de una idea a un plan viable: evaluarla, definirla y escribir los pasos.",
+      "category": "planificacion"
     },
     {
-      "name": "diseno-ui",
-      "source": "./plugins/diseno-ui",
-      "description": "Diseño, UX, accesibilidad, animación y limpieza de interfaces que parecen hechas por IA."
+      "name": "ejecutar-plan",
+      "source": "./plugins/ejecutar-plan",
+      "description": "Llevar un plan ya escrito hasta una rama revisada y lista para unir.",
+      "category": "planificacion"
     },
     {
-      "name": "render-3d",
-      "source": "./plugins/render-3d",
-      "description": "3D para la web con Three.js y React Three Fiber, y modelado, materiales y render con Blender."
+      "name": "ponytail",
+      "source": "./plugins/ponytail",
+      "description": "Simplificar código: el cambio mínimo, revisar excesos y registrar deuda.",
+      "category": "codigo"
+    },
+    {
+      "name": "seguridad-web",
+      "source": "./plugins/seguridad-web",
+      "description": "Revisar la seguridad de una API y de su frontend.",
+      "category": "seguridad"
+    },
+    {
+      "name": "entender-codigo",
+      "source": "./plugins/entender-codigo",
+      "description": "Orientarse en un repositorio desconocido o grande.",
+      "category": "codigo"
+    },
+    {
+      "name": "trabajo-en-paralelo",
+      "source": "./plugins/trabajo-en-paralelo",
+      "description": "Repartir tareas independientes entre varios agentes sin que se pisen.",
+      "category": "agentes"
+    },
+    {
+      "name": "animacion-ui",
+      "source": "./plugins/animacion-ui",
+      "description": "Crear y revisar animaciones de interfaz.",
+      "category": "diseno"
+    },
+    {
+      "name": "threejs",
+      "source": "./plugins/threejs",
+      "description": "Construir escenas 3D para la web con Three.js y React Three Fiber.",
+      "category": "3d"
+    },
+    {
+      "name": "blender",
+      "source": "./plugins/blender",
+      "description": "Modelar, iluminar, renderizar y exportar con Blender. Necesita Blender en el equipo.",
+      "category": "3d"
     },
     {
       "name": "hyperframes",
       "source": "./plugins/hyperframes",
-      "description": "Video y motion graphics. Necesita HyperFrames y FFmpeg."
+      "description": "Crear y renderizar video con HyperFrames. Necesita HyperFrames y FFmpeg.",
+      "category": "video"
     },
     {
       "name": "replica-apps",
       "source": "./plugins/replica-apps",
-      "description": "Analizar una app y construir una versión propia, de la investigación al lanzamiento."
+      "description": "Analizar una app existente y construir una versión propia, paso a paso.",
+      "category": "producto"
     },
     {
-      "name": "desarrollo-avanzado",
-      "source": "./plugins/desarrollo-avanzado",
-      "description": "Opcional: crear skills, investigar, navegar código grande y controlar Orca o Herdr."
+      "name": "orca",
+      "source": "./plugins/orca",
+      "description": "Controlar Orca desde Claude. Necesita Orca en el equipo.",
+      "category": "agentes"
+    },
+    {
+      "name": "systematic-debugging",
+      "source": "./plugins/systematic-debugging",
+      "description": "Encontrar la causa de un error antes de corregirlo.",
+      "category": "codigo"
+    },
+    {
+      "name": "test-driven-development",
+      "source": "./plugins/test-driven-development",
+      "description": "Escribir la prueba antes que el código.",
+      "category": "codigo"
+    },
+    {
+      "name": "verification-before-completion",
+      "source": "./plugins/verification-before-completion",
+      "description": "Comprobar que algo funciona antes de darlo por terminado.",
+      "category": "codigo"
+    },
+    {
+      "name": "tauri-secure-bridge",
+      "source": "./plugins/tauri-secure-bridge",
+      "description": "Comandos e IPC seguros en apps Tauri 2.",
+      "category": "seguridad"
+    },
+    {
+      "name": "windows-app-debugging",
+      "source": "./plugins/windows-app-debugging",
+      "description": "Diagnosticar cierres, cuelgues y fallos de apps en Windows.",
+      "category": "codigo"
+    },
+    {
+      "name": "firmware-embebido",
+      "source": "./plugins/firmware-embebido",
+      "description": "Firmware para ESP32, Arduino, STM32, RP2040 y nRF.",
+      "category": "firmware"
+    },
+    {
+      "name": "impeccable",
+      "source": "./plugins/impeccable",
+      "description": "Diseñar, criticar y pulir una interfaz con su propio sistema de diseño.",
+      "category": "diseno"
+    },
+    {
+      "name": "unslop-anything",
+      "source": "./plugins/unslop-anything",
+      "description": "Detectar y corregir interfaces que parecen hechas por IA.",
+      "category": "diseno"
+    },
+    {
+      "name": "web-design-guidelines",
+      "source": "./plugins/web-design-guidelines",
+      "description": "Revisar accesibilidad y buenas prácticas de una interfaz.",
+      "category": "diseno"
+    },
+    {
+      "name": "shadcn",
+      "source": "./plugins/shadcn",
+      "description": "Añadir, corregir y componer componentes de shadcn/ui.",
+      "category": "diseno"
+    },
+    {
+      "name": "tailwind-design-system",
+      "source": "./plugins/tailwind-design-system",
+      "description": "Crear un sistema de diseño con Tailwind CSS v4.",
+      "category": "diseno"
+    },
+    {
+      "name": "css-expert",
+      "source": "./plugins/css-expert",
+      "description": "Resolver un problema concreto de CSS.",
+      "category": "diseno"
+    },
+    {
+      "name": "frontend-design",
+      "source": "./plugins/frontend-design",
+      "description": "Estilo: interfaz original con una dirección visual marcada.",
+      "category": "diseno"
+    },
+    {
+      "name": "design-taste-frontend",
+      "source": "./plugins/design-taste-frontend",
+      "description": "Estilo: composición y tipografía cuidadas en React y Tailwind.",
+      "category": "diseno"
+    },
+    {
+      "name": "high-end-visual-design",
+      "source": "./plugins/high-end-visual-design",
+      "description": "Estilo: aspecto de agencia o marca prémium.",
+      "category": "diseno"
+    },
+    {
+      "name": "minimalist-ui",
+      "source": "./plugins/minimalist-ui",
+      "description": "Estilo: minimalista y editorial.",
+      "category": "diseno"
+    },
+    {
+      "name": "ui-design-aesthetics",
+      "source": "./plugins/ui-design-aesthetics",
+      "description": "Estilo: pantallas con mucha información, reveladas por niveles.",
+      "category": "diseno"
+    },
+    {
+      "name": "3dviz-pro-max",
+      "source": "./plugins/3dviz-pro-max",
+      "description": "Visualizaciones 3D de datos, productos o procesos.",
+      "category": "3d"
+    },
+    {
+      "name": "last30days",
+      "source": "./plugins/last30days",
+      "description": "Qué se ha dicho de un tema en los últimos 30 días.",
+      "category": "investigacion"
+    },
+    {
+      "name": "research-deep",
+      "source": "./plugins/research-deep",
+      "description": "Investigar una lista de elementos con los mismos campos.",
+      "category": "investigacion"
+    },
+    {
+      "name": "humanizer",
+      "source": "./plugins/humanizer",
+      "description": "Quitar el tono de IA de un texto.",
+      "category": "texto"
+    },
+    {
+      "name": "mejora-recursiva",
+      "source": "./plugins/mejora-recursiva",
+      "description": "Mejorar algo por ciclos medidos.",
+      "category": "skills"
+    },
+    {
+      "name": "writing-skills",
+      "source": "./plugins/writing-skills",
+      "description": "Escribir y probar una skill.",
+      "category": "skills"
+    },
+    {
+      "name": "find-skills",
+      "source": "./plugins/find-skills",
+      "description": "Buscar una skill que ya exista.",
+      "category": "skills"
+    },
+    {
+      "name": "token-efficiency",
+      "source": "./plugins/token-efficiency",
+      "description": "Gastar menos tokens en Claude Code.",
+      "category": "agentes"
+    },
+    {
+      "name": "herdr-hc-orchestration",
+      "source": "./plugins/herdr-hc-orchestration",
+      "description": "Controlar agentes con Herdr. Necesita Herdr en el equipo.",
+      "category": "agentes"
+    },
+    {
+      "name": "agentes-desarrollo",
+      "source": "./plugins/agentes-desarrollo",
+      "description": "Seis agentes especializados para Claude Code y Cowork.",
+      "category": "agentes"
     }
   ]
 }

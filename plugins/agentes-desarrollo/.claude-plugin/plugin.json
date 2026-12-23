@@ -1,0 +1,8 @@
+{
+  "name": "agentes-desarrollo",
+  "version": "1.0.0",
+  "description": "Seis agentes especializados para Claude Code y Cowork.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

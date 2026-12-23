@@ -1,0 +1,8 @@
+{
+  "name": "trabajo-en-paralelo",
+  "version": "1.0.0",
+  "description": "Repartir tareas independientes entre varios agentes sin que se pisen.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

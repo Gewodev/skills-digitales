@@ -1,0 +1,8 @@
+{
+  "name": "threejs",
+  "version": "1.0.0",
+  "description": "Construir escenas 3D para la web con Three.js y React Three Fiber.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

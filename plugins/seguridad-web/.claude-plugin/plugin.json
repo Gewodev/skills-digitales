@@ -1,0 +1,8 @@
+{
+  "name": "seguridad-web",
+  "version": "1.0.0",
+  "description": "Revisar la seguridad de una API y de su frontend.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

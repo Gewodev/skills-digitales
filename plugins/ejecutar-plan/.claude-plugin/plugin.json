@@ -1,0 +1,8 @@
+{
+  "name": "ejecutar-plan",
+  "version": "1.0.0",
+  "description": "Llevar un plan ya escrito hasta una rama revisada y lista para unir.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

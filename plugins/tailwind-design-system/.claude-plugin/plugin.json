@@ -1,0 +1,8 @@
+{
+  "name": "tailwind-design-system",
+  "version": "1.0.0",
+  "description": "Crear un sistema de diseño con Tailwind CSS v4.",
+  "author": {
+    "name": "Skills personales"
+  }
+}
