@@ -1,0 +1,38 @@
+{
+  "name": "skills-digitales",
+  "owner": {
+    "name": "Skills personales"
+  },
+  "plugins": [
+    {
+      "name": "desarrollo",
+      "source": "./plugins/desarrollo",
+      "description": "Viabilidad, planificación, código, errores, pruebas, seguridad, firmware y revisión. Incluye agentes especializados."
+    },
+    {
+      "name": "diseno-ui",
+      "source": "./plugins/diseno-ui",
+      "description": "Diseño, UX, accesibilidad, animación y limpieza de interfaces que parecen hechas por IA."
+    },
+    {
+      "name": "render-3d",
+      "source": "./plugins/render-3d",
+      "description": "3D para la web con Three.js y React Three Fiber, y modelado, materiales y render con Blender."
+    },
+    {
+      "name": "hyperframes",
+      "source": "./plugins/hyperframes",
+      "description": "Video y motion graphics. Necesita HyperFrames y FFmpeg."
+    },
+    {
+      "name": "replica-apps",
+      "source": "./plugins/replica-apps",
+      "description": "Analizar una app y construir una versión propia, de la investigación al lanzamiento."
+    },
+    {
+      "name": "desarrollo-avanzado",
+      "source": "./plugins/desarrollo-avanzado",
+      "description": "Opcional: crear skills, investigar, navegar código grande y controlar Orca o Herdr."
+    }
+  ]
+}

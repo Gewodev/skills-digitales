@@ -1,0 +1,8 @@
+{
+  "name": "replica-apps",
+  "version": "1.0.0",
+  "description": "Analizar una app y construir una versión propia, de la investigación al lanzamiento.",
+  "author": {
+    "name": "Skills personales"
+  }
+}

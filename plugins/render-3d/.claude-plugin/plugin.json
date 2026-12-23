@@ -1,0 +1,8 @@
+{
+  "name": "render-3d",
+  "version": "1.0.0",
+  "description": "3D para la web con Three.js y React Three Fiber, y modelado, materiales y render con Blender.",
+  "author": {
+    "name": "Skills personales"
+  }
+}
